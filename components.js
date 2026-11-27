@@ -161,8 +161,10 @@
                     <div>
                         <p class="footer-title">Nous suivre</p>
                         <ul class="mt-3 space-y-1 text-sm">
-                            <li><a class="footer-link" href="mailto:compagniephaestos@gmail.com">compagniephaestos@gmail.com</a></li>
+                            <li><a class="footer-link" href="mailto:compagniephaestos@gmail.com">Direction Artistique : compagniephaestos@gmail.com</a></li>
+                            <li><a class="footer-link" href="mailto:compangniephaestos.adm@gmail.com">Communication : compangniephaestos.adm@gmail.com</a></li>
                             <li><a class="footer-link" href="https://www.instagram.com/compagnie._.phaestos" target="_blank" rel="noopener noreferrer">Instagram : @compagnie._.phaestos<span class="sr-only"> (nouvel onglet)</span></a></li>
+                            <li><a class="footer-link" href="https://www.facebook.com/profile.php?id=61595394879847" target="_blank" rel="noopener noreferrer">Facebook : Compagnie Phaestos<span class="sr-only"> (nouvel onglet)</span></a></li>
                         </ul>
                     </div>
                 </div>
